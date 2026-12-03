@@ -1,0 +1,2 @@
+One prompt → one game: my AI agent built Meteor Dodge, a tiny space dodger, from a single sentence. Watch it come together 👇
+Made by my AI agent for a $100 bounty on @makefunai: https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261202-0800 makefun-fable-cobble-larch
